@@ -42,7 +42,7 @@ categories: [заметки, книги]
 {: #perepiska}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/perepiska.webp" alt="«Переписка, 1942–1982»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/perepiska.jpg" alt="«Переписка, 1942–1982»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Клод Леви-Стросс, Роман Якобсон**  
 Москва — Дело, РАНХиГС, 2022. — 424 с. — ISBN 978-5-85006-378-8.
@@ -61,7 +61,7 @@ categories: [заметки, книги]
 {: #daneliya}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/daneliya.webp" alt="«Кот ушёл, а улыбка осталась»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/daneliya.jpg" alt="«Кот ушёл, а улыбка осталась»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Георгий Данелия**  
 Кот ушёл, а улыбка осталась. Маленькие истории, байки кинорежиссёра  
@@ -81,7 +81,7 @@ categories: [заметки, книги]
 {: #sovremenniki}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/sovremenniki.jpeg" alt="«Современники»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/sovremenniki.jpg" alt="«Современники»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Корней Чуковский**  
 Собрание сочинений в шести томах. Том 2. Современники  
@@ -129,7 +129,7 @@ categories: [заметки, книги]
 {: #ai}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/ai.jpeg" alt="«Если кто-то его создаст — все погибнут»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/ai.jpg" alt="«Если кто-то его создаст — все погибнут»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Элиезер Юдковский, Нейт Соарес**  
 Если кто-то его создаст — все погибнут. Почему сверхчеловеческий ИИ уничтожит нас всех  
@@ -149,7 +149,7 @@ categories: [заметки, книги]
 {: #tokyo}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/tokyo.webp" alt="«Издатель из Токио»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/tokyo.jpg" alt="«Издатель из Токио»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Дзюнъитиро Симада**  
 Издатель из Токио. Когда упрямая любовь к книгам становится делом всей жизни  
@@ -169,7 +169,7 @@ categories: [заметки, книги]
 {: #vishnevy-sad}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/vishnevy.png" alt="«Вишнёвый сад»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/vishnevy.jpg" alt="«Вишнёвый сад»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Антон Чехов**  
 Москва — МИФ, 2026. — 288 с. — ISBN 978-5-00281-152-6.
@@ -194,7 +194,7 @@ categories: [заметки, книги]
 {: #durman-vostoka}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/durman.jpeg" alt="«Дурман Востока»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/durman.jpg" alt="«Дурман Востока»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Давид Хименес**  
 Дурман Востока. По следам Оруэлла, Конрада, Киплинга и других великих писателей, зачарованных Азией  
@@ -214,7 +214,7 @@ categories: [заметки, книги]
 {: #yogananda}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/yogananda.jpeg" alt="«Автобиография йога»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/yogananda.jpg" alt="«Автобиография йога»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Парамаханса Йогананда**  
 Москва — АСТ, 2024. — 528 с. — ISBN 978-5-17-164577-9.
@@ -239,7 +239,7 @@ categories: [заметки, книги]
 {: #evm}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/evm.jpeg" alt="«Беседы о поколениях ЭВМ»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/evm.jpg" alt="«Беседы о поколениях ЭВМ»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Н. П. Бусленко, В. Н. Бусленко**  
 Москва — Молодая гвардия, 1977. — 240 с.
@@ -260,7 +260,7 @@ categories: [заметки, книги]
 {: #burkeman}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/burkeman.jpeg" alt="«Радость неидеальной жизни»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/burkeman.jpg" alt="«Радость неидеальной жизни»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Оливер Беркман**  
 Радость неидеальной жизни. 28 дней на поиск своего пути  
@@ -282,7 +282,7 @@ categories: [заметки, книги]
 {: #motylek}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/motylek.jpeg" alt="«Мотылёк и гора»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/motylek.jpg" alt="«Мотылёк и гора»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Эд Сизар**  
 Мотылёк и гора. История о любви, войне и Эвересте  
@@ -302,7 +302,7 @@ categories: [заметки, книги]
 {: #sun-tzu}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/sun.jpeg" alt="«Искусство побеждать»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/sun.jpg" alt="«Искусство побеждать»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Сунь-цзы**  
 Москва — Эксмо, 2023. — 368 с. — ISBN 978-5-04-094483-5.
@@ -323,7 +323,7 @@ categories: [заметки, книги]
 {: #obladat}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/obladat.jpeg" alt="«Обладать»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/obladat.jpg" alt="«Обладать»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Антония Сьюзен Байетт**  
 Обладать. Романтический роман  
@@ -343,7 +343,7 @@ categories: [заметки, книги]
 {: #hui}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/hui.png" alt="«Вопрос о технике в Китае»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/hui.jpg" alt="«Вопрос о технике в Китае»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Юк Хуэй**  
 Вопрос о технике в Китае. Эссе о космотехнике  
@@ -363,7 +363,7 @@ categories: [заметки, книги]
 {: #novaya-zhizn}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/novaya.jpeg" alt="«П. Ш. Новая жизнь»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/novaya.jpg" alt="«П. Ш. Новая жизнь»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Дмитрий Хара**  
 П. Ш. Новая жизнь. Обратного пути уже не будет!  
@@ -389,7 +389,7 @@ categories: [заметки, книги]
 {: #florensky}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/florensky.jpeg" alt="«Флоренский»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/florensky.jpg" alt="«Флоренский»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Михаил Кильдяшов**  
 Флоренский. Нельзя жить без Бога!  
@@ -437,7 +437,7 @@ categories: [заметки, книги]
 {: #lhotse}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/lhotse.jpeg" alt="«Южная стена Лхоцзе»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/lhotse.jpg" alt="«Южная стена Лхоцзе»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Эдвард Морган**  
 Южная стена Лхоцзе. Коварные маршруты четвёртого восьмитысячника мира  
@@ -459,7 +459,7 @@ categories: [заметки, книги]
 {: #wilson}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/wilson.jpeg" alt="«Имитация строгости»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/wilson.jpg" alt="«Имитация строгости»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Марк Уилсон**  
 Имитация строгости. Альтернативная история аналитической философии  
@@ -491,7 +491,7 @@ categories: [заметки, книги]
 {: #shakhovskaya}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/shakhovskaya.jpeg" alt="«В поисках Набокова. Отражения»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<img src="{{ site.baseurl }}/assets/images/posts/books-2026/shakhovskaya.jpg" alt="«В поисках Набокова. Отражения»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
 
 **Зинаида Шаховская**  
 Москва — Книга, 1991. — 316, [1] с. — ISBN 5-212-00448-9.
