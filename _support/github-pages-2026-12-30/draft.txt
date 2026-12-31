@@ -1,0 +1,18 @@
+I have verified all the suggested settings.
+
+Repository: https://github.com/kagort/tea_peaks_talks
+
+- Public repository under a personal account.
+- All GitHub Actions are allowed.
+- Both build and deploy jobs use runs-on: ubuntu-latest.
+- No self-hosted runners are configured.
+- Both the default GitHub Pages workflow and a custom workflow are stuck in the queue.
+- The API returns runner_id: null and runner_name: null.
+
+Additionally, workflow run 52818836924 has been stuck for over 50 minutes. Both cancellation and force-cancellation return HTTP 409 with the following message:
+
+"Cannot cancel a workflow re-run that has not yet queued."
+
+However, the API reports its status as queued.
+
+Could you please investigate the backend workflow scheduling state for this repository and clear any stuck workflow runs? Please escalate this issue to the GitHub Actions engineering team if necessary.

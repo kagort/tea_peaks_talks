@@ -1,0 +1,15 @@
+Subject: Actions run stuck in queued state, cancel and force-cancel return HTTP 409
+
+Please investigate scheduling for https://github.com/kagort/tea_peaks_talks and clear the stale rerun if appropriate. This is a public personal repository using standard GitHub-hosted ubuntu-latest runners. No self-hosted runners are configured.
+
+As of 2026-12-30 20:07 UTC:
+https://github.com/kagort/tea_peaks_talks/actions/runs/52818836924
+Attempt 1 was cancelled. The run has shown queued since 19:10 UTC. Both POST /cancel and POST /force-cancel returned HTTP 409:
+"Cannot cancel a workflow re-run that has not yet queued."
+
+Two builds for commit f582320d5e12c4689581c5cfcac4c16bab2d51b1 were also queued at 20:07 UTC:
+Pages: https://github.com/kagort/tea_peaks_talks/actions/runs/52829244486/job/163534418619
+Custom: https://github.com/kagort/tea_peaks_talks/actions/runs/52829246693/job/163534420024
+Both jobs reported labels ["ubuntu-latest"], runner_id null, runner_name null and steps []. No logs were available for the queued custom run.
+
+Does incident https://www.githubstatus.com/incidents/7tc25rmr251l also affect standard GitHub-hosted runners? If not, please check whether a separate backend scheduling issue affects this repository. The custom workflow is attached as pages.yml.txt.

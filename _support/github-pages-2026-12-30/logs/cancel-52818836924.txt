@@ -1,0 +1,11 @@
+GitHub Actions annotation (build)
+The run was canceled by @kagort.
+
+gh run cancel 52818836924
+Cannot cancel a workflow run that is completed
+
+POST /repos/kagort/tea_peaks_talks/actions/runs/52818836924/force-cancel
+{"message":"Cannot cancel a workflow re-run that has not yet queued.","documentation_url":"https://docs.github.com/rest/actions/workflow-runs#force-cancel-a-workflow-run","status":"409"}
+
+POST /repos/kagort/tea_peaks_talks/actions/runs/52818836924/cancel
+{"message":"Cannot cancel a workflow re-run that has not yet queued.","documentation_url":"https://docs.github.com/rest/actions/workflow-runs#cancel-a-workflow-run","status":"409"}
