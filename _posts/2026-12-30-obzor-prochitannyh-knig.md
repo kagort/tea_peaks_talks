@@ -341,7 +341,9 @@ categories: [заметки, книги]
 {: #hui}
 
 <div markdown="1" style="display: flow-root">
-<img src="{{ site.baseurl }}/assets/images/posts/books-2026/hui.jpg" alt="«Вопрос о технике в Китае»" width="145" loading="lazy" style="float: left; max-width: 32%; margin: 0 1rem .5rem 0;">
+<span style="float: left; width: 145px; max-width: 32%; margin: 0 1rem .5rem 0; aspect-ratio: 545 / 808; overflow: hidden;">
+  <img src="{{ site.baseurl }}/assets/images/posts/books-2026/hui.png" alt="«Вопрос о технике в Китае»" loading="lazy" style="display: block; width: 188.99%; max-width: none; height: auto; transform: translate(-24.08%, -6.25%);">
+</span>
 
 **Юк Хуэй**  
 Вопрос о технике в Китае. Эссе о космотехнике  
